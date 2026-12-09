@@ -1,362 +1,356 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T08:50:00+08:00",
- "analysis": "今日主軸是「輝達合規風暴的市場餘震」與「管制雙向化」:台股單日重挫2077點(#1),但供應鏈稱並非全面凍結(#2);美國出口管制聲勢升高(#4)、MATCH法案瞄準ASML(#9),中國也擬管制3D NAND技術出口(#14)。同時產業基本面仍在推進:台積電亞利桑那第五座廠動土(#5)、仁武園區逾3700億投資(#7)、載板再漲價(#11),但新雲端資本支出預測遭下修40%(#6)與聯準會升息預期(#12)為需求面添變數。",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T08:45:00+08:00",
+ "analysis": "今日主軸是「輝達風暴」從市場情緒轉向法律與政策層面:國會證詞、台美雙邊起訴與管制同步升級;同時AI伺服器營收仍創新高,基本面與合規風險並存。",
  "analysis_editor": {
   "persona_title": "總編輯視角:資深 B2B 科技媒體總編輯",
-  "summary": "今天的新聞版面被「輝達事件的第二波效應」主導。台股收盤重挫2077點、創史上第4大跌點(#1),但DIGITIMES報導鴻海、廣達未獲停止出貨指示,供應鏈稱「非全面凍結」(#2)。對B2B媒體而言,重點不在指數,而在於釐清審查的實際範圍、KYC流程與出貨節奏,避免讀者被市場情緒帶著走。\n\n政策面正在從「美國單向管制」轉為「多方角力」:美國晶片出口管制聲勢升高(#4)、荷蘭部長赴美遊說反對針對ASML的MATCH法案(#9),中國則擬要求3D NAND晶圓接合技術出口須經批准(#14),SK海力士也放棄美國NAND建廠計畫(#15)。這是值得做成系列專題的結構性變化:管制已延伸到設備與技術授權。\n\n產業基本面並未停擺:台積電亞利桑那第五座晶圓廠動土(#5)、日月光領軍仁武園區逾3700億元投資(#7)、三星與SK海力士再度調漲IC載板採購價約15%(#11),台積電領導人更公開點名設備商是算力短缺根源(#8)。另一方面,彭博報導新雲端支出預測下修40%(#6),AI需求是否轉弱需要以數據檢驗。技術題材上,AI代理互通聯盟(#3)、Astera Labs光通訊晶片與竹北據點(#16)、AMD收購機器人模擬公司(#18)、AI發現密碼學弱點加速PQC(#19)都是可延伸的專題。",
+  "summary": "輝達事件進入第三階段:從股價與出貨傳聞,走向法律紀錄與政策行動。輝達法務在國會證稱曾與中國有非公開協議(#1),台灣起訴書揭露B300伺服器經日本轉運的具體路徑(#3),經濟部隨即表態擬擴大高階晶片出口管制(#4),美國商務部也發布新規鎖定雲端租用漏洞(#5)。再加上輝達延遲季報、坦承內控重大缺失(#11),這已不只是單一公司危機,而是AI供應鏈合規制度的重塑。至於輝達要求華碩、仁寶暫停出貨一事(#2),目前仍是傳聞,經長表示未獲美方通知,報導上必須清楚區分傳聞與事實。\n\n基本面仍穩:緯創11月營收創新高、廣達寫同期最佳(#6),亞馬遜Trainium供應鏈帶動緯穎、台達電(#13),足以平衡「AI需求反轉」的說法。技術與產能面,蘋果揭露台積電亞利桑那廠將生產1億顆晶片(#7)、日月光加碼加州測試據點(#8)、傳聯發科開發CoWoS+EMIB混合封裝(#9,單一來源待查證),三大記憶體廠在CES前把戰線拉到HBM之外(#12)。\n\n政經面要留意關稅向外擴散:川普揚言最高300%關稅施壓韓廠(#10)、美國對越南啟動301調查(#14),對台商的海外產能配置都是直接衝擊;反觀中國批准首批鎵出口美國(#19)則是少見的緩和訊號。",
   "implications_taiwan": [
-   "輝達出貨審查屬局部而非全面凍結(#2),但台灣ODM/組裝廠的出口合規與客戶KYC成本將結構性上升。",
-   "美、荷、中三方的設備與技術管制角力(#4、#9、#14)讓台灣晶圓與記憶體業者的設備取得、技術授權風險升高。",
-   "台積電美國擴產(#5)與仁武投資(#7)同步進行,台灣同時面臨供應鏈外移與在地高階封測聚落深化兩股力量。",
-   "載板漲價(#11)與設備瓶頸(#8)顯示AI供應鏈瓶頸正往上游材料與設備移動,台灣相關業者議價能力有機會提升。",
-   "新雲端支出下修(#6)若擴散至CSP,將影響伺服器、電源、散熱等台廠2027年訂單能見度。"
+   "台灣出口管制擴大(#4)加上起訴書揭露轉運路徑(#3),伺服器ODM、通路、物流與報關業者的KYC與合規成本將結構性上升。",
+   "美國雲端租用新規(#5)可能壓抑東南亞、中東新興資料中心需求,影響台灣伺服器出貨地區結構。",
+   "ODM營收創新高(#6)與CSP自研晶片(#13)顯示台廠客戶多元化,可降低單一依賴輝達的風險。",
+   "越南301調查(#14)與半導體關稅威脅(#10)讓台商「中國+1」與赴美投資的成本計算更複雜。",
+   "封測與先進封裝外移美國(#7、#8)持續,台灣在地高階產能的定位需要重新論述。"
   ],
   "story_angles": [
-   "「合規成本」專題:從輝達審查看台灣AI伺服器出口的KYC、轉運管控與成本(#1、#2、#4)。",
-   "「管制雙向化」系列:MATCH法案、中國3D NAND技術出口規則與SK海力士投資轉向(#9、#14、#15)。",
-   "「瓶頸上移」:設備交期與載板漲價對台灣設備、材料供應鏈的機會(#8、#11)。",
-   "「光進銅退?」:Astera Labs光通訊晶片與台灣研發據點,串聯矽光子/CPO報導(#16)。",
-   "「AI資安新戰線」:AI發現密碼學弱點與PQC遷移時程,對IoT與網通業者的意義(#19),可結合IoT安全/EU CRA議題。"
+   "「AI出口合規新常態」專題:台美管制、起訴案例與業者SOP(#3、#4、#5)。",
+   "「數據說話」:用11月營收檢驗AI需求是否反轉(#6、#13)。",
+   "「CoWoS之外」:混合封裝、英特爾EMIB與台灣ASIC業者的選擇(#9),須先查證。",
+   "「關稅地圖2027」:越南301、半導體關稅對台商產能配置的影響(#10、#14)。",
+   "「AI資安與PQC」:從Anthropic限制破解加密談IoT與網通業者的準備(#20、#18)。"
   ],
   "questions_to_track": [
-   "輝達出貨審查的範圍、時程與是否擴及更多台廠?供應鏈出貨是否在Q1恢復正常(#2)?",
-   "美國國會出口管制相關法案與MATCH法案的立法進度(#4、#9)。",
-   "中國3D NAND技術出口規則草案是否定案,對韓廠授權與全球NAND供應的影響(#14)。",
-   "新雲端資本支出下修是否擴散至大型CSP的2027年預算(#6)?",
-   "本週聯準會決策結果與對台幣、台股科技股的影響(#12)。",
-   "AI代理互通聯盟的參與者與標準內容(#3)。"
+   "輝達非公開協議的具體內容與國會後續動作(#1)。",
+   "經濟部擴大管制的品項清單與實施時程(#4)。",
+   "輝達要求台廠暫停出貨傳聞是否獲證實(#2)。",
+   "輝達何時補交季報、內控缺失範圍及評等機構反應(#11)。",
+   "聯發科混合封裝傳聞是否屬實(#9)。",
+   "越南301調查時程與台商因應(#14)。"
   ]
  },
  "analysis_executive": {
   "persona_title": "CEO/COO 視角:科技公司高階主管",
-  "summary": "從經營角度,今天最需要分清「市場情緒」與「營運現實」。台股重挫(#1)反映的是估值與合規風險重新定價,但供應鏈表示非全面凍結(#2)。高階主管應立即盤點:哪些客戶與出貨路徑可能落入審查範圍、KYC與最終用戶證明是否完備,以及現金流與存貨對出貨延遲的承受度。\n\n中期最大的變數是政策與資本支出週期。美國出口管制動能升高(#4)、MATCH法案可能波及設備(#9)、中國反向管制技術出口(#14),意味供應鏈布局要用「多方管制」情境規劃。需求端,新雲端支出預測下修40%(#6)、聯準會升息預期(#12)可能壓縮客戶擴張步伐;但台積電持續美國擴產(#5)、仁武投資落地(#7)、載板漲價(#11)與設備短缺(#8)也顯示高階產能仍吃緊。決策上宜「守合規、穩現金、選擇性擴產」。",
+  "summary": "對經營者而言,今天最重要的訊號是「合規成為營運成本與風險的一部分」。台美雙邊同時收緊:台灣擬擴大高階晶片出口管制並嚴懲違規轉運(#4),美國鎖定雲端租用漏洞(#5),起訴書也證明第三地轉運會被追查(#3)。客戶審查、最終用途確認與出貨文件,將直接影響交期與商譽。輝達自身治理問題(#1、#11)則提醒企業評估對單一大客戶的依賴與應收帳款風險。\n\n需求面尚未出現反轉證據:ODM營收創新高(#6),CSP自研晶片打開新客戶來源(#13)。但產能與關稅布局需要重算:美國在地製造進展(#7、#8)、半導體高關稅威脅(#10)、越南301調查(#14)都可能改變2027年的資本支出與產地決策。\n\n短期內,建議以「需求穩、合規緊」作為營運基調:維持AI伺服器相關產能與交期承諾,同時把合規審查納入接單流程與報價成本;中期則需在美國、越南、台灣之間重新權衡產地配置,並透過CSP自研晶片、先進封裝多元路線(#9)與HBM以外的記憶體新架構(#12)尋找合作機會。中國批准鎵出口美國(#19)若常態化,可稍微緩解化合物半導體材料的供應壓力,但仍應保留備援來源。",
   "implications_taiwan": [
-   "AI伺服器供應鏈短期面臨出貨節奏不確定與客戶付款條件談判壓力(#2)。",
-   "設備與技術出口管制擴大(#9、#14)提高晶圓廠與記憶體業者的擴產風險與時程不確定性。",
-   "上游材料(載板)與設備供給吃緊(#8、#11),具產能的台廠議價力上升,但下游成本壓力增加。",
-   "若新雲端支出放緩(#6),客戶集中於新雲端業者的台廠營收波動風險最高。"
+   "出口合規流程(KYC、最終用途、轉運稽核)將成為接單門檻,中小供應商的負擔相對更重(#3、#4)。",
+   "客戶組合從輝達平台擴展到CSP自研晶片,是降低集中風險的機會(#13)。",
+   "越南與美國的關稅風險(#10、#14)會影響台商海外產能的成本優勢。",
+   "2027年製造業產值預估成長13%(#16),但需求變數仍高,擴產宜分階段。"
   ],
   "decision_considerations": [
-   "供應鏈/合規:全面檢視出口客戶最終用途與轉運路徑,強化KYC與合規文件,預估審查造成的交期延遲(#2、#4)。",
-   "客戶:評估客戶組合中新雲端與大型CSP的比重,分散對單一客群的依賴(#6)。",
-   "資本支出:擴產決策納入設備交期拉長與管制情境(#8、#9),分階段投入。",
-   "合作/購併:關注AI代理互通標準(#3)、光互連(#16)與實體AI平台(#18)的生態合作機會;台灣新創被併購案例(#17)可作為策略投資參考。",
-   "財務/風險:利率上升(#12)與匯率波動下,檢視融資成本與避險部位;資安方面提早規劃PQC遷移(#19)。"
+   "供應鏈:盤點經第三地出貨的訂單與經銷通路,建立轉運稽核機制(#3、#4、#5)。",
+   "客戶:評估對輝達相關訂單的集中度,加速CSP與ASIC客戶布局(#6、#13)。",
+   "資本支出:美國與越南產能投資納入關稅情境分析(#10、#14)。",
+   "合作:先進封裝多元路線(CoWoS、EMIB)與記憶體新架構的技術合作機會(#9、#12)。",
+   "風險:關注輝達治理與信用風險對付款條件的影響(#11);關鍵材料如鎵的供應變化(#19)。"
   ],
   "questions_to_track": [
-   "輝達審查何時結束、標準為何?主要客戶是否要求預付款或調整付款條件(#2)?",
-   "大型CSP 2027年資本支出指引是否跟進新雲端下修(#6)?",
-   "MATCH法案與中國技術出口規則對設備與技術授權的實際限制(#9、#14)。",
-   "載板與設備價格/交期在2027上半年的走勢(#8、#11)。",
-   "聯準會決策後的資金成本與台幣走勢(#12)。"
+   "台灣擴大管制的正式公告與過渡期(#4)。",
+   "美國雲端租用新規對海外資料中心客戶的實際限制(#5)。",
+   "輝達補交財報時程與內控改善措施(#11)。",
+   "半導體關稅是否正式實施及豁免條件(#10)。",
+   "CES 2027記憶體新產品規格與量產時程(#12)。"
   ]
  },
  "items": [
   {
    "rank": 1,
-   "category": "B",
-   "title_original": "〈台股盤後〉台積電跌120元大盤重挫2077點失守3萬9 創史上第4大收盤跌點",
-   "title_zh": "台積電跌120元、加權指數重挫2077點失守3萬9,創史上第4大收盤跌點",
-   "title_en": "",
-   "source": "鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5keENjemNtT0R4R1V1WVpIRXo0UGx4RGhTc1ZWMXJvVnBJM2ZhUkdoNkhYdERPMWlfSEUtbjlobFliV3EzQ1dxUE12UzBSQUk?oc=5",
-   "published_at": "2026-12-07T09:16:10+00:00",
-   "why_it_matters": "輝達出貨審查疑雲引爆台股單日史上第4大跌點,權值股與AI供應鏈同步重挫,反映市場對AI供應鏈合規與估值的雙重疑慮。",
-   "angle": "AI供應鏈「合規折價」來了嗎?盤點跌停族群(CCL、ABF、散熱)與抗跌族群的差異與基本面。",
+   "category": "A",
+   "title_original": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "title_zh": "輝達首席法務向國會證稱:公司曾與中國達成「非公開」協議",
+   "title_en": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95SXJJRktVNW1LVFhQOTlFRmF0enJEbUQ4elVrQjUtc0VpRml1V1ROQ050OHlLWWZsS3VFOFRWZUFPbi1HR0t3dU5LYU1LelRaR0lmWVpJOFlnWTA?oc=5",
+   "published_at": "2026-12-08T10:17:17+00:00",
+   "why_it_matters": "輝達法務高層在國會證詞中承認與中國有非公開協議,使輝達對華銷售的合規問題從傳聞進入正式紀錄,美國出口管制可能進一步收緊。",
+   "angle": "協議內容與時間軸整理;對台灣AI伺服器與零組件供應鏈的合規連鎖效應。",
    "companies": [
-    "TSMC"
+    "Nvidia"
    ]
   },
   {
    "rank": 2,
    "category": "B",
-   "title_original": "鴻海、廣達未獲指示！ NVIDIA出貨傳按暫停、然供應鏈坦言「非全面凍結」",
-   "title_zh": "鴻海、廣達未獲指示!NVIDIA出貨傳按暫停,供應鏈坦言「非全面凍結」",
+   "title_original": "輝達要求華碩、仁寶暫停出貨？龔明鑫：美方沒通知",
+   "title_zh": "輝達要求華碩、仁寶暫停出貨?龔明鑫:美方沒有通知",
    "title_en": "",
-   "source": "DIGITIMES",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDdYcWVZMHJfWUpJYVIxVGVSN1BUQ0p3cS1PY0lMVVJIdFZyZXdvRUluMFRXaEFSSUpIby1xTjVNTnU3bG1VV1k5b1NoUHpjZ0xkZ292T2ZkX0NtQWdLWGhrM2dXUVV6akZOaVRsUS1TZDNFaFlrMkhsWUFSYk4yTUNTN0pEamt3emhMeXpR?oc=5",
-   "published_at": "2026-12-07T18:58:57+00:00",
-   "why_it_matters": "主要ODM表示未接獲停止出貨指示,顯示輝達審查屬局部而非全面凍結,但出貨節奏與客戶KYC要求將成短期變數。",
-   "angle": "專訪ODM/供應鏈:出貨審查實際流程、KYC成本與對Q1出貨的影響。",
+   "source": "ETtoday財經雲",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WbHAxVUQ0ZlFkajlpWFhyM1VsNmVVam9hdnJ6S0kxZmpPbGlRSU9oNHFIbmRoQlNzRmJSZDlodXRFelBtbWVFdmZYUDBvd1JLUlHSAVBBVV95cUxOYVdqVHBVNXVsakU3OXRyWUlHbW05bndjSVlpWlVwRkpNY2NiMmZOV3JySHJaM19XSU9UWEZYSm5kc1FpUnJHU2lfeVNhSnNieQ?oc=5",
+   "published_at": "2026-12-08T13:14:00+00:00",
+   "why_it_matters": "輝達出貨暫停傳聞延燒到品牌與ODM廠,經濟部長表示未接獲美方通知;相關說法仍屬傳聞,尚未獲當事公司證實。",
+   "angle": "查證報導:台廠實際出貨狀況、客戶端審查流程與時程;區分傳聞與事實。",
    "companies": [
-    "Foxconn",
-    "Quanta",
     "Nvidia"
    ]
   },
   {
    "rank": 3,
-   "category": "A",
-   "title_original": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-   "title_zh": "輝達、OpenAI、微軟將組聯盟,推動AI代理互通",
-   "title_en": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-   "published_at": "2026-12-07T18:39:32+00:00",
-   "why_it_matters": "AI代理(Agent)跨平台互通標準由三大巨頭主導,將影響企業AI部署架構與軟硬體生態,台灣伺服器與企業軟體業者需關注標準走向。",
-   "angle": "AI代理標準戰:台灣企業與SI業者如何因應跨平台代理生態?",
+   "category": "B",
+   "title_original": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal — 8 units evade authorities, 56 intercepted due to documentation issues",
+   "title_zh": "台灣起訴書揭露:64台輝達B300伺服器經日本轉運走私中國,8台流出、56台因文件問題遭攔截",
+   "title_en": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal — 8 units evade authorities, 56 intercepted due to documentation issues",
+   "source": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZi1BbzAtSUdFSDZFNG91NE9RY2h4TG9keXMwUVJkUUNmRTI2dmtWR1M0cnVtRF92bWpHdUh1dUpCZ1dEVF9lNEVZWjV3OXZrOTJ5ZTVEcEVqbGVuYmRuY2ZWaXpjaFg3NWlrR1NPRUd5bnhVLVc0cXZOV2ZwXy1BcmxUQUl0ekdRd2s4REpEbGhaME5wclhXMFc5bDNMcEJEVnYxQnBUVllteldHQWdXaURWVUhQSUdCQW15QmZQT1NzaTJXT2dfZG1OS0JsNFVtMTJLekxpMkJDd0NXU0xBa1lDU3FNWFNFMkY4Q200MjNsTV9XV2lPbTYwd0NwM2NNVzROeXFlZjNHSU96ci1telVWQ0dnVGlYdHp0NTFNbjdMb0phaXIwWHhkN3d4OE83OTBlVlhzbFBvUEFKSVM5VkxDUQ?oc=5",
+   "published_at": "2026-12-08T21:00:00+00:00",
+   "why_it_matters": "台灣司法起訴書揭露具體轉運路徑,顯示第三地轉運是管制漏洞,台灣伺服器出口的合規審查將更嚴格。",
+   "angle": "轉運走私手法圖解;伺服器廠、物流與報關業者的KYC責任。",
    "companies": [
-    "Microsoft",
-    "OpenAI",
     "Nvidia"
    ]
   },
   {
    "rank": 4,
    "category": "C",
-   "title_original": "Chip export controls gain momentum after tough week for Nvidia’s Huang",
-   "title_zh": "黃仁勳艱難一週後,美國晶片出口管制聲勢升高",
-   "title_en": "Chip export controls gain momentum after tough week for Nvidia’s Huang",
-   "source": "The Hill",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUo0d1BPX19Ld1YxRTk4cjRCbGsycmg3REhmUUxROHY1ZnI4d3RhZW1MMkc1TjBZQjJWNFBSTjF5TWViUzlpcU1oa1g5RVdVQnhVX0ZBXzdmT1F5aExxQk9ZdkV3WEpIYlo0LTBWNVdzMFBuRkNqOG1qRHg1RENFMlYwYVNkZw?oc=5",
-   "published_at": "2026-12-07T20:00:00+00:00",
-   "why_it_matters": "美國國會與行政部門加強AI晶片出口管制的動能升溫,台灣作為AI伺服器主要出口地,合規與轉運管控壓力將持續增加。",
-   "angle": "美國出口管制立法進度追蹤:台廠出口合規體系與成本如何升級?",
-   "companies": [
-    "Nvidia"
-   ]
+   "title_original": "經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲",
+   "title_zh": "經濟部擬擴大高階晶片出口管制 龔明鑫:查出違規轉運將嚴懲",
+   "title_en": "",
+   "source": "公視新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iUUw1VllvRkxlRlFOVjBQQW5sOXZSaEFEOEItZnRXeFZ4a1h0UnVrYmlYNW1NeXZIU05vVlZmUHBWQjJsY0Rkdkxyc0ZJOEk?oc=5",
+   "published_at": "2026-12-08T12:15:20+00:00",
+   "why_it_matters": "台灣政府擬擴大高階晶片出口管制範圍並嚴懲違規轉運,直接影響國內AI伺服器、晶片與相關零組件出口作業。",
+   "angle": "專訪/整理:擴大管制的品項範圍、申報流程與業者合規成本。",
+   "companies": []
   },
   {
    "rank": 5,
-   "category": "A",
-   "title_original": "TSMC breaks ground on fifth Arizona fab, unveils South Campus",
-   "title_zh": "台積電亞利桑那第五座晶圓廠動土,並公布南方廠區",
-   "title_en": "TSMC breaks ground on fifth Arizona fab, unveils South Campus",
-   "source": "Evertiq",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdm9VZGxzVnFkVUpsWkR1Q2hpS3Q1bUxrOFY1NEdUWEtLbVFBRklxc0NHaGhkSHlSRElxVm5SSWNFd0lyQTRKLTZFcS1mZEdHUkU5TXdoMzFCckZBRlNDS01OQ3lBMUJQYWlhakRrUlU4S2ZqbkhBNGFENVR5RzRWbTBweUtlT3B1SVJERWFhZFZkLXI4a0xZYWpkYUc?oc=5",
-   "published_at": "2026-12-07T11:00:00+00:00",
-   "why_it_matters": "台積電持續擴大美國產能布局,牽動台灣設備、廠務與材料供應鏈赴美,以及台美產能分工的長期討論。",
-   "angle": "台積電美國擴產下的台灣供應鏈「跟著走」:廠務、設備、化學品業者機會與挑戰。",
+   "category": "C",
+   "title_original": "Commerce says it has issued a rule targeting the AI chip cloud loophole",
+   "title_zh": "美國商務部宣布發布新規,鎖定AI晶片「雲端租用」漏洞",
+   "title_en": "Commerce says it has issued a rule targeting the AI chip cloud loophole",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PVE5GYWJ4X2ppbHRjaTUteUxZRXBwVkRVUDZMZWNBREJTRjc3VlVIMDJ1M1lWanFmWVo2SmxrWXBQTmQy?oc=5",
+   "published_at": "2026-12-08T22:16:53+00:00",
+   "why_it_matters": "美國將管制延伸至透過海外雲端租用先進AI算力的途徑,可能影響海外資料中心與雲端服務商的客戶結構與需求。",
+   "angle": "雲端漏洞是什麼?對東南亞、中東資料中心與台灣伺服器出貨的潛在影響。",
+   "companies": []
+  },
+  {
+   "rank": 6,
+   "category": "B",
+   "title_original": "緯創11月營收創新高 廣達寫同期最佳| 證券",
+   "title_zh": "緯創11月營收創新高,廣達寫同期最佳",
+   "title_en": "",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4N0JHMWdVSURqOEhxS0xNWkFPU0tHM1hmVnNzeW8teExnWS1tY0JGS0Y5TUNzYkhqbFlZeG1KVGc1Q3JiT05NOEQ1R19pWkUwQVZrb0VOOE5DaXFWblE?oc=5",
+   "published_at": "2026-12-08T12:34:00+00:00",
+   "why_it_matters": "在輝達出貨疑雲下,緯創、廣達11月營收仍創新高或同期新高,顯示AI伺服器出貨動能持續。",
+   "angle": "以營收數據檢驗「AI需求反轉」說法;各ODM的客戶組合(CSP vs. 輝達平台)比較。",
    "companies": [
+    "Wistron",
+    "Quanta"
+   ]
+  },
+  {
+   "rank": 7,
+   "category": "A",
+   "title_original": "Apple Says TSMC Arizona Fab Will Make 100 Mn Chips for Its Products",
+   "title_zh": "蘋果:台積電亞利桑那廠將為其產品生產1億顆晶片",
+   "title_en": "Apple Says TSMC Arizona Fab Will Make 100 Mn Chips for Its Products",
+   "source": "Analytics India Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJCVXl2ZjM3bVcxMUlKTVRnVl9jd2Vkd0ktdEVtckJnbDE3MmNYVERfaU1YVUpWclQ2bnZPUU5UOWRkT213Q0NURTNIaUExV1UtVWFIZmNlbHJBcFZCWk9KYUI5c2pUbU1weGc3WjlXZXhyTGMyRENFbV82dDRjNXpENEZTcU5KZHNZSnRqRzNVeWt1Tnl2V3VrZWI2T09ORGVhQ3BIT0I?oc=5",
+   "published_at": "2026-12-08T03:23:33+00:00",
+   "why_it_matters": "蘋果公開台積電美國廠的晶片產量數字,凸顯美國在地製造的實質進展,也牽動台灣與美國產能分配。",
+   "angle": "台積電美國廠產能與良率進度;對台灣本地製程配置與供應鏈外移的影響。",
+   "companies": [
+    "Apple",
     "TSMC"
    ]
   },
   {
-   "rank": 6,
-   "category": "D",
-   "title_original": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
-   "title_zh": "資料中心疑慮升溫,新雲端(Neocloud)支出預測遭下修40%",
-   "title_en": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
-   "published_at": "2026-12-07T06:43:00+00:00",
-   "why_it_matters": "據彭博報導,新雲端業者未來數年資本支出預測遭大幅下修,若成真將影響AI伺服器、電源與散熱等台灣供應鏈的訂單能見度。",
-   "angle": "AI資本支出是否見頂?比較CSP與新雲端業者支出結構對台廠的不同影響。",
-   "companies": []
-  },
-  {
-   "rank": 7,
-   "category": "B",
-   "title_original": "經部助攻AI布局點火 日月光領軍半導體業進駐仁武投產逾3700億",
-   "title_zh": "經濟部助攻AI布局,日月光領軍半導體業進駐仁武,投資逾3700億元",
-   "title_en": "",
-   "source": "鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GeUZrVzFpbkoyel9maHRBNGFndFZTRngzVEloNzk4c3NlX2JYanBVSnpPVzhFSVo4TTNyRnctU3F0XzhwdGdQS2p1ZUt6WEU?oc=5",
-   "published_at": "2026-12-07T09:05:27+00:00",
-   "why_it_matters": "即使市場震盪,半導體封測與測試投資仍持續落地高雄,強化南部半導體聚落與高階測試產能。",
-   "angle": "南部半導體廊帶最新樣貌:仁武園區投資、人才與用地議題。",
-   "companies": [
-    "ASE",
-    "Samsung"
-   ]
-  },
-  {
    "rank": 8,
-   "category": "W",
-   "title_original": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
-   "title_zh": "「記住他的臉」:台積電領導人點名ASML、Lam Research、應用材料執行長,指設備短缺為全球算力不足根源",
-   "title_en": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
-   "source": "Tom's Hardware",
-   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5",
-   "published_at": "2026-12-07T12:03:08+00:00",
-   "why_it_matters": "台積電公開把產能瓶頸指向半導體設備供應,顯示AI晶片供給受限已從晶圓廠延伸至設備端,影響設備交期與擴產節奏。",
-   "angle": "設備交期成新瓶頸:台灣設備與零組件國產化的機會在哪?",
+   "category": "A",
+   "title_original": "日月光砸7.4億元購加州建物擴AI高階晶片測試| 產經",
+   "title_zh": "日月光砸7.4億元購加州建物,擴充AI高階晶片測試",
+   "title_en": "",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pblg5dmRYZ1NNTjdmOHlpbGhxSU9jNURRRUV1bVE1bS1Xb20yNjM0ZkVEWVpYYXRtN01Mc1d2TTN0UUZYcnZrYnVBeTRZYnN1ZmlNeUhhSmUwcVZQTHc?oc=5",
+   "published_at": "2026-12-08T06:31:00+00:00",
+   "why_it_matters": "日月光在美國增加AI高階測試據點,反映封測業跟著客戶在地化布局。",
+   "angle": "封測美國化:日月光海內外雙軌擴產策略與測試設備需求。",
    "companies": [
-    "TSMC",
-    "ASML"
+    "ASE"
    ]
   },
   {
    "rank": 9,
-   "category": "C",
-   "title_original": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
-   "title_zh": "荷蘭貿易部長赴美,遊說反對針對ASML的MATCH法案",
-   "title_en": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJoUTVMZmhUckY0VnAyWGxGRUlBeE9Qb044NUI1eHYwczF0QWtvcXRhejE0X1A0ZVlxX3RhVWRYdVdFamp4RG42WnY1MmE5V0dicThKMnVFT1RWN2lKQy01OXk2S3lxSGRHZnZveWNEUUQwczNMMUNUUmlHZWw4QXZYNVJMQnFhdHFnelQ2dVFxd25EaE1HY084TG5YZlpyOVk3RU85M3J5NkxfS2NUTU9YdlV0bnN3WDNUMnhWbHJpV3BqemtrbEFYS1c?oc=5",
-   "published_at": "2026-12-07T12:43:51+00:00",
-   "why_it_matters": "美國MATCH法案若擴大限制ASML設備出口,將改寫全球半導體設備管制版圖,亦可能波及台灣晶圓廠的設備取得與服務。",
-   "angle": "設備出口管制的下一步:MATCH法案對全球晶圓廠與台灣的意涵。",
+   "category": "A",
+   "title_original": "聯發科傳開發混合封裝技術 結合台積電CoWoS與英特爾EMIB",
+   "title_zh": "傳聯發科開發混合封裝技術,結合台積電CoWoS與英特爾EMIB",
+   "title_en": "",
+   "source": "PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWGhnSU9kc0pVbHozZ1BXRzFfNlVTMEhRc2lKWWdHbFB2emE0UFZ1bjJhTFE4SFM0NkgwUmZDQ1c0UElOOWJtbXg4YWUtZEpRaFJCejA4eWhWUDJSVFNrT1dwa0pUSWFNZVJZUzREbDU1YTZGZUtKSHk5QVhnNFFXekt5VGNadWFWMFAzTQ?oc=5",
+   "published_at": "2026-12-08T01:45:46+00:00",
+   "why_it_matters": "此為傳聞(單一來源)。若屬實,代表ASIC業者在CoWoS產能吃緊下尋求多元封裝方案,英特爾先進封裝有機會打入台灣客戶。",
+   "angle": "「CoWoS之外」:混合封裝技術路線與英特爾EMIB的競爭力;須向聯發科查證。",
    "companies": [
-    "ASML"
+    "Intel",
+    "TSMC",
+    "MediaTek"
    ]
   },
   {
    "rank": 10,
-   "category": "A",
-   "title_original": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
-   "title_zh": "亞馬遜AI新策略:開放權重模型搭配專為其設計的晶片",
-   "title_en": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA?oc=5",
-   "published_at": "2026-12-07T18:49:12+00:00",
-   "why_it_matters": "亞馬遜以開放權重模型結合自研晶片推進AI布局,強化CSP自研ASIC趨勢,與台灣ASIC設計服務及伺服器代工鏈相關。",
-   "angle": "CSP自研晶片+開放模型:台灣ASIC設計服務與ODM的新角色。",
+   "category": "D",
+   "title_original": "川普再威脅最高300%關稅！三星、SK海力士赴美投資壓力升高",
+   "title_zh": "川普再揚言最高300%關稅,三星、SK海力士赴美投資壓力升高",
+   "title_en": "",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBENkk4bmF2enNaMm9LX2FNQzVpSC1PU1FDUXJ0UDN3OHdwZlRkVUJhdG1ZRmQ2TExLZW1ReXhJR0ZRcEd5WjhOaHRPU0JYQnM?oc=5",
+   "published_at": "2026-12-08T14:10:04+00:00",
+   "why_it_matters": "美國以關稅施壓記憶體大廠赴美設廠,半導體關稅風險再升高,台灣晶片業者同樣面臨類似壓力。",
+   "angle": "半導體關稅情境分析:對台、韓廠美國投資承諾的比較。",
    "companies": [
-    "Amazon"
+    "Samsung",
+    "SK hynix"
    ]
   },
   {
    "rank": 11,
-   "category": "B",
-   "title_original": "罕見！三星、SK海力士今年二度上調記憶體IC載板採購價 本輪再漲15%左右",
-   "title_zh": "罕見!三星、SK海力士今年二度上調記憶體IC載板採購價,本輪再漲約15%",
-   "title_en": "",
-   "source": "鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lN1lKNG5LV0k3SWVZR2Itc3p5RXNna09lMWY1aWNuQ25BemdnUzMzbXFId0NzUkpPQXFSOXl3MjlEYnBxOUVWVDJ3d0NQNms?oc=5",
-   "published_at": "2026-12-07T13:00:06+00:00",
-   "why_it_matters": "記憶體大廠再度調漲IC載板採購價,反映載板供給吃緊,台灣載板廠的議價與獲利結構可能受惠。",
-   "angle": "載板漲價循環:欣興、南電、景碩等台廠的產能與價格策略。",
-   "companies": [
-    "SK hynix",
-    "Samsung"
-   ]
-  },
-  {
-   "rank": 12,
-   "category": "D",
-   "title_original": "Wall Street braces for a Fed hike Wednesday as Tesla and Nvidia drag tech lower",
-   "title_zh": "華爾街備戰週三聯準會升息,特斯拉與輝達拖累科技股",
-   "title_en": "Wall Street braces for a Fed hike Wednesday as Tesla and Nvidia drag tech lower",
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTWRGclhDNll1ZkhPSjhJNm9qQ2MwbFd6TEt2RVB2S1lIN0dKbUVZSUlKcG02OFgtandXX196dFRpaVVLMC1ZN1ZOMldCQ0VWMVd6ZXZuSEVxV01ZT2lINHU2Zm13MEo3S0pqeg?oc=5",
-   "published_at": "2026-12-07T12:50:14+00:00",
-   "why_it_matters": "市場預期聯準會可能升息,利率走向將影響科技股估值與企業融資成本,也牽動台股與新台幣匯率。",
-   "angle": "升息環境下的科技業:資本支出、融資與匯率風險的影響。",
-   "companies": [
-    "Nvidia",
-    "Tesla"
-   ]
-  },
-  {
-   "rank": 13,
    "category": "W",
-   "title_original": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "title_zh": "TechCrunch:輝達與北京監管機構的秘密協議,助中國AI實驗室追趕",
-   "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "source": "TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5",
-   "published_at": "2026-12-07T21:23:35+00:00",
-   "why_it_matters": "媒體報導揭露輝達過往與中國監管機構的協議(屬報導內容,待官方說明),恐進一步強化美方管制與調查力道,間接影響台灣供應鏈。",
-   "angle": "輝達中國議題延燒:政策風險如何傳導到台灣伺服器供應鏈?",
+   "title_original": "輝達延遲提交季報 坦承內控重大缺失",
+   "title_zh": "輝達延遲提交季報,坦承內部控制有重大缺失",
+   "title_en": "",
+   "source": "新頭條",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TaktyUE9CN1dDdEVGVUtuUnViNmdWcVJfcEd0YXU1ckwxaWhiSlhmamFqX2JxUUtWWUJHcUVSY2RYUkdZRkpNcjZ3V2I0QmU4dlVCZA?oc=5",
+   "published_at": "2026-12-08T01:52:59+00:00",
+   "why_it_matters": "全球AI龍頭延遲季報並承認內控重大缺失,治理風險可能影響其信用評等、客戶信心與供應鏈訂單節奏。",
+   "angle": "輝達治理風波的時間軸;對台灣供應鏈的財務與訂單風險評估。",
    "companies": [
     "Nvidia"
    ]
   },
   {
-   "rank": 14,
-   "category": "C",
-   "title_original": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval",
-   "title_zh": "中國出口規則草案恐衝擊三星、SK海力士與長江存儲的專利授權,3D NAND晶圓接合技術出口需北京批准",
-   "title_en": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval",
-   "source": "Tom's Hardware",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNeHkybTFBendvNXFhc2VYeVRxS3g3U29LYmdZX0h0bFFyQ3JhckdTWGxQYTVaalowQ3BBNWZsbjFhem1ra1RnSmtObUswSzh4WWFmODlCdlRqVFNkWjRNdF9aNGtVZXRtVW5tU3NnRlF6ck1EdUs1S3o3R0VxWUM5VWg0WFU2VnVpUXdESGN0bUFQcVhMemZTeHNXTEl2MGRUOC1kTkFWNjh0NU1CN0VKbjR1LVRGUXAwZHdFNXdHZmpWN3J1LTVrMWdyX0ppRGhrZXc1UVdwZ241Z1ZxdEpHbEtjU3ROU05obXVoa3pCd2hoMWkxSGlocWk1V2VMWTk3alRHNTIzUmEyZGQwVVdnclVHZVNjM1NPSGVROGcyOTFuaXBzMjRmaUhtNndLblpDalJRem5samRHcGpVUnFpcVNndXljckRWeUlXbWlPeUE1emxPSjBwMjBWbmY0QTZRa1E?oc=5",
-   "published_at": "2026-12-07T13:02:44+00:00",
-   "why_it_matters": "中國反向祭出技術出口管制,記憶體技術流動受限,顯示美中科技管制已雙向化,影響全球NAND技術與供應鏈布局。",
-   "angle": "中國技術出口管制反制:對全球記憶體與台灣記憶體廠的影響。",
+   "rank": 12,
+   "category": "A",
+   "title_original": "Samsung, SK hynix and Micron Take the AI Memory Fight Beyond HBM at CES 2027",
+   "title_zh": "三星、SK海力士與美光將在CES 2027把AI記憶體戰線延伸至HBM之外",
+   "title_en": "Samsung, SK hynix and Micron Take the AI Memory Fight Beyond HBM at CES 2027",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUbmtQNVE1eW1GZl9HdVAxOFByaGdVY21xMkNyWEpLTmIxa0k1TzNHVG4ybWF6eHFYcjFveGNJSm9INHJMamtxN19yOXU4X3Y4aHpVT1VFQVVQd3RvQnlfVjI0MGd0a2ZWZEZlTm5PaUUxWUNWakE?oc=5",
+   "published_at": "2026-12-08T21:26:00+00:00",
+   "why_it_matters": "三大記憶體廠的競爭從HBM擴大到其他AI記憶體產品,將牽動模組、控制晶片與封裝供應鏈。",
+   "angle": "CES 2027前瞻:HBM之外的AI記憶體新架構與台灣控制IC、模組廠的機會。",
    "companies": [
     "SK hynix",
+    "Samsung",
+    "Micron"
+   ]
+  },
+  {
+   "rank": 13,
+   "category": "A",
+   "title_original": "亞馬遜 Trainium 年營收上看千億！供應鏈一次看，緯穎、台達電先卡位",
+   "title_zh": "亞馬遜Trainium年營收上看千億!供應鏈一次看,緯穎、台達電先卡位",
+   "title_en": "",
+   "source": "鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fbHNVMVUwNFRUajI0RDlxZHJPekhFMHlIenRtTDVrS0xOZDdYLU5jS3BMVlVFTHVidE5yVFBkQ21wYVdFMU9LRkZJOEFwNjJRR0VyN3hOdHJKNmNaOG1sWHkxZ3M?oc=5",
+   "published_at": "2026-12-08T04:47:38+00:00",
+   "why_it_matters": "雲端業者自研AI晶片規模擴大,為緯穎、台達電等台廠提供輝達以外的成長來源。",
+   "angle": "「去輝達化」下的CSP自研晶片供應鏈地圖。",
+   "companies": [
+    "Amazon",
+    "Wiwynn",
+    "Delta Electronics"
+   ]
+  },
+  {
+   "rank": 14,
+   "category": "D",
+   "title_original": "US Launches Section 301 Investigation into Vietnam with Proposed 35% Tariff; Taiwan External Trade Development Council Flags Two Major Tariff Risks for Taiwanese Manufacturers",
+   "title_zh": "美國對越南啟動301調查、擬課35%關稅;外貿協會點出台灣製造業兩大關稅風險",
+   "title_en": "US Launches Section 301 Investigation into Vietnam with Proposed 35% Tariff; Taiwan External Trade Development Council Flags Two Major Tariff Risks for Taiwanese Manufacturers",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YMjR0SUFCM0NsU0otOXhnZmxqOFdodHBKUkl5OEdwWXFEZHFyd0liSlZpNm5sak0wWno0ZFNnRmNlTklKamhsekc0NTkyc2ZPc1pfd2VsSXc2WTRQT3BrUUE1SjZSc2lYOGRieVRHU3dVWTRrdVE?oc=5",
+   "published_at": "2026-12-08T21:55:00+00:00",
+   "why_it_matters": "越南是台廠分散生產的重要基地,301調查與高關稅可能打亂台商「中國+1」布局。",
+   "angle": "台商越南產能盤點:電子組裝、零組件廠受影響程度與因應。",
+   "companies": []
+  },
+  {
+   "rank": 15,
+   "category": "B",
+   "title_original": "台日半導體合作再升級 資誠攜手SEMI布局材料創新與供應鏈協作",
+   "title_zh": "台日半導體合作再升級 資誠攜手SEMI布局材料創新與供應鏈協作",
+   "title_en": "",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQk5lWGJLOFQwVkt3dktfV2RsSTZFSm1ZMWp5SGRzMVBfUENUUlVlckNDbldidVFIVXBXLV9WZjNTQlJhcVNlN1JDRTJUQlB5UFFHWWRlRU1KZw?oc=5",
+   "published_at": "2026-12-08T08:58:40+00:00",
+   "why_it_matters": "台日在半導體材料領域的合作深化,有助於台灣強化關鍵材料供應韌性。",
+   "angle": "SEMICON Japan系列:台日材料合作的具體項目與參與廠商。",
+   "companies": [
     "Samsung"
    ]
   },
   {
-   "rank": 15,
-   "category": "C",
-   "title_original": "SK海力士為何放棄美國NAND建廠計畫？ 美中管制、需求降溫終成絆腳石",
-   "title_zh": "SK海力士為何放棄美國NAND建廠計畫?美中管制、需求降溫成絆腳石",
-   "title_en": "",
-   "source": "DIGITIMES",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjRnNvenR3Z25PbW9BTkNTM0RLQjBTYlNzOXlQWENucUVoNldVSDV5cnA4S1NsSXVHSkRsZ1FqNWJtalFaNTZiTDNicFVEMHdjQVRYOEdVVmJzWk1JQnFFeGNCQ3lnNktKYk1F?oc=5",
-   "published_at": "2026-12-07T16:22:25+00:00",
-   "why_it_matters": "管制與需求雙重因素讓記憶體大廠調整美國投資,顯示地緣政策正左右全球半導體投資地圖。",
-   "angle": "美國製造的極限:從SK海力士案看各國半導體投資誘因與風險。",
-   "companies": [
-    "SK hynix"
-   ]
-  },
-  {
    "rank": 16,
-   "category": "A",
-   "title_original": "光學上場、銅纜不退！Astera Labs 發表首款光通訊晶片，竹北加開新辦公室擴大研發",
-   "title_zh": "光學上場、銅纜不退!Astera Labs發表首款光通訊晶片,竹北加開新辦公室擴大研發",
-   "title_en": "",
-   "source": "INSIDE",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOE9qLUJDR1k4Zjh2akZneUM3NmgyLUhqeXNDNGkzSzcwWXk0Vm1ZeGNDTDhnbVpPWERaNWd1aVQ1UmhBcWozbC1zazVJSzZUMDU1dG5NcHItTUlFX2F1U05nd09HMUZKOTB6RURxMGNTNFNNX3NaVlRjSkR4dEFQbzE2X0NJS3VVUXhmYmpsNUdNNjBHaHEwaEZubWlpTWlaclVJ?oc=5",
-   "published_at": "2026-12-07T07:40:39+00:00",
-   "why_it_matters": "AI互連大廠推出光通訊晶片並擴大台灣研發據點,呼應矽光子/光互連趨勢,也帶動台灣人才與供應鏈合作機會。",
-   "angle": "光進銅退?AI資料中心互連技術路線與台灣布局。",
+   "category": "B",
+   "title_original": "Manufacturing output value to grow 13% in 2027",
+   "title_zh": "2027年台灣製造業產值預估成長13%",
+   "title_en": "Manufacturing output value to grow 13% in 2027",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42LW9Xel82SmkxUjJYUUZMeHA5UGNkV25GOGU4d2paWTZfTWd1dXVfY3F4V1gyWlRjdWU5MjZCVVNaRmtqNngtdTFxZHZ3dFNyTzZXSjQtUlRORG5CbW16R1pqTXB6NFNXZ3Bycng2RWRBQ01LZVE?oc=5",
+   "published_at": "2026-12-08T16:00:00+00:00",
+   "why_it_matters": "研究機構預估2027年製造業產值續增13%,AI需求仍是主要動能,但同時有變數需留意。",
+   "angle": "2027產業展望:AI動能延續與三大變數(依原報導)。",
    "companies": []
   },
   {
    "rank": 17,
-   "category": "B",
-   "title_original": "高通收購台灣新創見臻科技，深化眼動追蹤與XR創新技術布局",
-   "title_zh": "高通收購台灣新創見臻科技,深化眼動追蹤與XR技術布局",
-   "title_en": "",
-   "source": "iThome",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzLTBfN2RTVWo2YmN5THFYaTUzRnAtSVl4cXp6ZkptUGZRZDlJdEpLUVhkNFJOdlVNTnZtdURvV1ZCTXRZUWJ4NDBkTQ?oc=5",
-   "published_at": "2026-12-07T16:45:52+00:00",
-   "why_it_matters": "國際大廠收購台灣新創,顯示台灣在XR感測等利基技術具戰略價值,也為新創退場模式提供案例。",
-   "angle": "台灣新創被國際大廠併購的路徑:見臻案的啟示。",
+   "category": "C",
+   "title_original": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "title_zh": "歐盟要求亞馬遜、微軟遵守大型科技「守門人」規範",
+   "title_en": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa25VNVRiQ25vMXkzUjBYMVZXZTBXZ3RVdzlUMVJJWU41anljSExhSlpvWlk2bEstcjFHNWM2STFqVV81Y1hnUzRJVnpTWDlDcDVCNmpma1dGLW81MjhIbmVXYUxaTUJmRzV0clpWQW5QQUVGX0Frem16WXg3Y0ZrbG1NcGRqYThIMXNpRmJCN0xrbUxhakdNZE1IZHpwLURCUHBwSDhYN0Q2a1JT?oc=5",
+   "published_at": "2026-12-08T19:13:52+00:00",
+   "why_it_matters": "歐盟將雲端服務納入守門人監管,可能改變雲端市場競爭與客戶合約條件。",
+   "angle": "歐盟DMA延伸至雲端:對台灣企業上雲與在地雲端業者的意義。",
    "companies": [
-    "Qualcomm"
+    "Amazon",
+    "Microsoft"
    ]
   },
   {
    "rank": 18,
-   "category": "A",
-   "title_original": "AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware",
-   "title_zh": "AMD收購Robotec.ai,串聯機器人模擬與其硬體",
-   "title_en": "AMD Acquires Robotec.ai to Link Robotics Simulation with Its Hardware",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1hnMHp5MFFZbVZmeGJfV1dqeUdJMW9XekxWNjZKd3lOSFFYSm04RXl2bEtiX3o4aUR6WDA2bmNrbzUzX2dCdFF4TTBjZ0xPa3VjSXBwWTdlWl9nN1g0M3M3RDRSV3FMYklrQXdILUNwdjctOXk1QUpyUlhhcFZVYnRzM1plQjZxSzdDbmdZYXh1Vm1YMmc?oc=5",
-   "published_at": "2026-12-07T21:46:04+00:00",
-   "why_it_matters": "AMD補強機器人模擬軟體,與輝達在實體AI(Physical AI)生態正面競爭,台灣機器人與邊緣運算業者將面臨更多平台選擇。",
-   "angle": "實體AI平台戰:AMD與輝達的機器人生態布局及台廠機會。",
+   "category": "C",
+   "title_original": "AI safety can't wait—We need bold action now to protect the public",
+   "title_zh": "微軟:AI安全刻不容緩,需要大膽行動保護大眾",
+   "title_en": "AI safety can't wait—We need bold action now to protect the public",
+   "source": "The Official Microsoft Blog",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5",
+   "published_at": "2026-12-08T12:07:34+00:00",
+   "why_it_matters": "微軟主張嚴格監管尖端AI模型、限制可破解加密的AI部署,可能影響全球AI監管方向。",
+   "angle": "大型科技公司主動要求監管的動機;對台灣AI基本法與企業AI治理的參考。",
    "companies": [
-    "AMD"
+    "Microsoft"
    ]
   },
   {
    "rank": 19,
    "category": "W",
-   "title_original": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "title_zh": "OpenAI、Anthropic證實密碼學弱點,瀏覽器逐步淘汰P-256",
-   "title_en": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "source": "SecurityWeek",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
-   "published_at": "2026-12-07T09:35:00+00:00",
-   "why_it_matters": "AI發現的密碼學弱點加速後量子密碼(PQC)遷移,對物聯網安全、晶片安全模組與網通設備廠商構成升級壓力。",
-   "angle": "AI資安新戰線:PQC遷移對台灣晶片、網通與IoT業者的時程壓力。",
-   "companies": [
-    "Anthropic",
-    "OpenAI"
-   ]
+   "title_original": "路透：中國批准2023年以來首批鎵出口美國| 兩岸",
+   "title_zh": "路透:中國批准2023年以來首批鎵出口美國",
+   "title_en": "",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01cjViNEgwWUJTTGh5dXUtZGowdnp2QWZZOGNaSVRZR0Q0ZURlTnlEbV94THFkX1pIVVNEUlJXUVFRcjJ3MmFyRUVOdEMzYXRpY0xfcXJaQjhPQlMwOXc?oc=5",
+   "published_at": "2026-12-08T10:17:00+00:00",
+   "why_it_matters": "中國放寬關鍵金屬鎵的對美出口,可能是美中關係轉圜的訊號,牽動化合物半導體材料供應。",
+   "angle": "化合物半導體材料供應鏈:鎵的價格與供應風險變化;須持續觀察是否常態化。",
+   "companies": []
   },
   {
    "rank": 20,
-   "category": "A",
-   "title_original": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "title_zh": "特斯拉與SpaceX因估值僵局突然終止超大型合併談判",
-   "title_en": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "published_at": "2026-12-07T20:25:30+00:00",
-   "why_it_matters": "史上最大合併案告吹,特斯拉股價重挫並拖累美股,也牽動電動車與低軌衛星相關台廠題材。",
-   "angle": "特斯拉、SpaceX分道揚鑣:對台灣電動車與低軌衛星供應鏈的意涵。",
+   "category": "W",
+   "title_original": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "title_zh": "Anthropic限制Claude模型用於破解密碼學",
+   "title_en": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+   "published_at": "2026-12-08T18:19:17+00:00",
+   "why_it_matters": "AI業者自我限制用於破解加密的研究,顯示AI對密碼學的威脅已成實際議題,加速後量子密碼(PQC)討論。",
+   "angle": "AI與密碼學安全:IoT、網通業者的PQC遷移時程。",
    "companies": [
-    "Tesla"
+    "Anthropic"
    ]
   }
  ]
