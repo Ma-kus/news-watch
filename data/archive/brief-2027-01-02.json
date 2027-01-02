@@ -1,0 +1,361 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:50:00+08:00",
+  "analysis": "新年首日焦點集中在三條主線:AI 晶片競局擴大(Google TPU、OpenAI、Broadcom)、記憶體超級周期(SK 海力士、美光、南韓出口),以及美中科技法制對抗(美國晶片出口管制入法、中國 AI 法草案)。台積電 1/14 法說與傳聞中的漲價是台灣供應鏈近期最大變數。",
+  "analysis_editor": {
+    "persona_title": "總編輯視角:資深 B2B 科技媒體總編輯",
+    "summary": "2027 年開年的新聞主軸很清楚:AI 算力不再是輝達一家的故事。Google TPU 傳明年投片量追平輝達(#1)、Oracle 與 Broadcom 押注 OpenAI(#4)、OpenAI 甚至不排除自建晶圓廠(#6),ASIC 與自研晶片路線加速成形,對台灣設計服務、代工與先進封裝鏈是結構性題材。\n\n第二條主線是記憶體。SK 海力士大舉下單 ASML(#2)、美光押注 AI 記憶體研發(#3)、南韓出口創新高並拉開與台灣差距(#10),美股全年美光大漲、輝達重挫(#17);但 SK 海力士 CEO 同時示警(#19),Apollo 經濟學家也點出 AI 支出逆風(#20),周期高點的討論值得深入。\n\n第三是政策:美國晶片出口管制入法(#12)、中國 AI 法草案納入報復條款(#14)、紐約 RAISE Act 上路(#13),加上賴總統新年談話回應「晶片中國製」(#15)。台積電傳漲價(#7,傳聞)與 1/14 法說(#9)則是本月台灣產業報導的主軸。",
+    "implications_taiwan": [
+      "ASIC 陣營壯大(#1、#4、#6),聯發科、世芯等設計服務與台積電先進製程/CoWoS 需求結構將更多元",
+      "記憶體周期由韓美主導(#2、#3、#10),台灣在 HBM 以外的封測、設備與載板(#5)環節需找到定位",
+      "美國出口管制入法(#12)與中國反制立法(#14)將提高台廠兩岸業務與轉運的合規成本",
+      "鴻海擴張美越產能(#8)顯示 AI 伺服器生產持續外移,台灣角色轉向研發與高階製造"
+    ],
+    "story_angles": [
+      "台積電 1/14 法說前瞻專題:資本支出、漲價傳聞(#7)與海外廠進度(#9)",
+      "ASIC 大未來:Google TPU、OpenAI、Broadcom 路線對台灣設計服務鏈的影響(#1、#4、#6)",
+      "記憶體超級周期的高點辯論:訪談記憶體與設備業者(#2、#19、#20)",
+      "出口管制入法後的台廠合規實務:邀請法遵與供應鏈主管座談(#12、#14)"
+    ],
+    "questions_to_track": [
+      "台積電漲價傳聞是否由法說或客戶證實,幅度與適用製程?",
+      "Google TPU 放量的實際投片與封裝分配,聯發科受惠程度?",
+      "美國晶片法施行細則與中國 AI 法定案時程,是否出現實際報復措施?",
+      "Anthropic 資安事件(#18)是否獲官方證實,對 AI 供應鏈資安規範的影響?",
+      "SK 海力士在台 AI 研究中心(#11)的規模與合作對象?"
+    ]
+  },
+  "analysis_executive": {
+    "persona_title": "CEO/COO 視角:科技公司高階主管",
+    "summary": "從經營角度,開年訊號是「需求仍強、但風險升高」。AI 晶片客戶多元化(#1、#4、#6)與記憶體大舉擴產(#2、#3)代表 2027 年訂單能見度仍在,但上游漲價(#7,傳聞)、載板長約鎖料(#5)意味成本與產能爭奪將加劇。\n\n另一方面,美中法制對抗(#12、#14)、AI 監管(#13)與 AI 支出放緩警訊(#19、#20)提醒管理層:產能擴張與客戶集中度需要情境規劃,資本支出節奏應保留彈性。\n\n具體而言,短期應優先處理三件事:一是在台積電法說(#9)前後重新檢視 2027 年成本假設與報價策略;二是針對記憶體與載板等瓶頸料件確認供貨承諾;三是盤點美中兩邊法規對現有客戶與出貨路徑的影響,避免因合規疏漏造成訂單或聲譽損失。南韓出口創新高(#10)也提醒台灣企業,記憶體周期帶來的競爭壓力將延伸至人才與資本市場。",
+    "implications_taiwan": [
+      "先進製程與載板成本上升(#5、#7),壓縮中下游毛利,需提前與客戶議定價格機制",
+      "AI 伺服器客戶在地化要求(#8)持續推動海外產能配置,台灣總部需強化管理與研發",
+      "出口管制入法(#12)使客戶審查、最終用途驗證成為營運必要成本",
+      "中國需求疲弱(#16)對成熟製程與零組件業務形成壓力"
+    ],
+    "decision_considerations": [
+      "供應鏈:關鍵材料(載板、記憶體)是否需簽長約或多元採購(#2、#5)",
+      "客戶:ASIC 客戶崛起(#1、#4)下,調整客戶組合、降低單一 GPU 客戶依賴",
+      "資本支出:以 AI 支出放緩情境(#20)做壓力測試,分階段擴產",
+      "合作:評估與韓系記憶體廠在台研發合作機會(#11)",
+      "風險:建立出口管制與兩岸法遵機制(#12、#14),並檢視 AI 資安防護(#18)"
+    ],
+    "questions_to_track": [
+      "台積電 1/14 法說的資本支出與 2027 年成長指引?",
+      "先進製程漲價是否落地,客戶轉嫁能力如何?",
+      "美國晶片法與中國 AI 法的實際執行與報復範圍?",
+      "記憶體價格與 HBM 供需在 2027 年下半年是否反轉?"
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "category": "A",
+      "title_original": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家",
+      "title_zh": "Google TPU 2027 年投片量傳追平輝達,聯發科可望成大贏家",
+      "title_en": "",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xeVlHYUs5VGhRU0RoQVhsd0dYUTlQOTRDSzdGZG1iWEVkdzduQWc4ZUEtVDBOOWFqWHJSQldEM1RSWXVwX1NZNXdGSDd3N3dpV0xIN2pYbE8wd9IBX0FVX3lxTE9RbWZHM3J6bkhveDlXWkhhV2FZOTljT0ZFZ1lIMXpOUzFjRXRmYy04MmxpdVpKSlNGWE9UMnY1MjBGc0YwZ0pNRFM0QWtDbDVqa0lUMllxQ1JUV0x3ZG1R?oc=5",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "why_it_matters": "Google 自研 AI 晶片規模化若成真,ASIC 陣營與台灣設計服務/代工鏈(聯發科、世芯、台積電)受惠,也衝擊 GPU 獨大格局。",
+      "angle": "ASIC vs GPU:TPU 放量對台灣設計服務與 CoWoS 產能分配的意義",
+      "companies": [
+        "Alchip",
+        "Google",
+        "Nvidia",
+        "MediaTek"
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "A",
+      "title_original": "SK Hynix Orders €6.5 Billion in ASML Machines as AI Memory Demand Surges",
+      "title_zh": "SK 海力士向 ASML 下單 65 億歐元設備,AI 記憶體需求飆升",
+      "title_en": "SK Hynix Orders €6.5 Billion in ASML Machines as AI Memory Demand Surges",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFRFbTFhZDBEVnBWQzd6anVRRjY4VlNoNkIydUcxNFBjb0ZtZm5ZSmFxOEdpLWRia2loSGQ4VmZKUmJSclBVWmRBdFVPNUt5TExiM2h2UXdPRG5Tb1lxbk1XRTQ4aERwejB0bURwTHB6Rm9yMllIcVo1NzZ0bGRXcDdpZUpCMHgtVnI5SFRXeFBsOGVud3Z0S1R6ekxwcXJF?oc=5",
+      "published_at": "2027-01-01T12:22:28+00:00",
+      "why_it_matters": "記憶體龍頭大舉採購 EUV 等設備,顯示 HBM 擴產周期延續,牽動先進封裝與設備零組件供應鏈。",
+      "angle": "HBM 擴產潮下,台灣設備、材料與封測廠的接單機會",
+      "companies": [
+        "SK hynix",
+        "ASML"
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "A",
+      "title_original": "MU Stock Gains On Micron's $10B AI Memory Bet – Nvidia's Jensen Huang, Apple's Tim Cook Back Research Push",
+      "title_zh": "美光押注 100 億美元 AI 記憶體研發,黃仁勳、庫克表態支持",
+      "title_en": "MU Stock Gains On Micron's $10B AI Memory Bet – Nvidia's Jensen Huang, Apple's Tim Cook Back Research Push",
+      "source": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFlaTERXVHBlYkFrTHZURU45YlBUNW1UemNaQmVXTVBOSWswV2JybjgtbWRvLXI2QjdtMzY4YmZ4b24tRVpweEQtLVF5Rlo2N0ZtWXkzd2tFOWdQaUg4ektDXzI0Unl2ZDVTNGNIU2p3aFdFMktCdnBqblZUSlBWczVYaThFQVVaOE5SVU5MWjZLZE9wbFZLbFo2MktjcU0yeTg3ZzR4SV9Od1RuWlpTZjZ0cTdOemVab0I1ajZ2b3Fzdw?oc=5",
+      "published_at": "2027-01-01T17:05:18+00:00",
+      "why_it_matters": "美光以大規模研發卡位 AI 記憶體,加上主要客戶背書,記憶體三強競爭升溫,台灣美光廠角色值得關注。",
+      "angle": "美光台灣廠在全球 HBM 布局中的定位",
+      "companies": [
+        "Apple",
+        "Nvidia",
+        "Micron"
+      ]
+    },
+    {
+      "rank": 4,
+      "category": "A",
+      "title_original": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+      "title_zh": "Oracle 與 Broadcom 砸 157 億美元押注 OpenAI",
+      "title_en": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+      "source": "TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzh6aWhKNUtQSEMtUk5sTmVoMjNZVTJGbHFxVXQxd1BLUzgxaTJtYmlETlhhMS1ETWRoZUZFUFgzS1BBazUwTzY1cTlONFNaX1ppWF9WdnFRdmtIM3JWWDlKeUt5NE9rUnJvTzVfd252U1owZjg5QzhEamZmQW03WDl6VnFtSjVVZWcwbUp6TGxWYjk5N0E?oc=5",
+      "published_at": "2027-01-01T15:32:37+00:00",
+      "why_it_matters": "雲端與 ASIC 廠以資金綁定 OpenAI 算力需求,AI 基礎建設的融資結構與風險值得檢視(另有報導稱 Oracle 向 Broadcom 借貸,細節待證實)。",
+      "angle": "AI 供應商融資化:「賣方融資」對台灣伺服器與晶片供應鏈帳款風險",
+      "companies": [
+        "Broadcom",
+        "OpenAI"
+      ]
+    },
+    {
+      "rank": 5,
+      "category": "A",
+      "title_original": "輝達砸重金搶AI載板！傳本月簽下9兆韓元大單 景碩專用產線投產時程也曝光",
+      "title_zh": "輝達傳本月簽下 9 兆韓元 AI 載板大單,景碩專用產線投產時程曝光",
+      "title_en": "",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPcWVwMEZQSE9OY2VtbE1EN3ZlUmd3SFhmTGgxOV9wd1k3R1RaazlMZ0FxYkQzbHB1NDhoTGNkVXVEeWZBVE5OWXlQbXMtaWMxQ0JwaE4yS2ozQjZ2Ql9TaEZtd1JoTU1WNF9pUHNVb09FZkhpS0dJenRGem05OF8ybDY2ZjNHbURlY3A5WWJPZFhYaHhZVEdjLWotdUNVNktQM2VmQmxQOG1kT0otUm5LRnFuSnRxdnU3VFI0YUFJbFRoMHp6UzM0WVJVVGwtMGlweC1aTy1meGQ5MDZuX3FzeUx6SEtEbGFZNndGdzdkN3YwNm9EUTZxLXFNN21uM183Mlk4YmxSSHE2RmpGVG8ycUlnc0pIT3dYeEJ5U25zTWlGdW9JdXc2UnkzTjdGaDR3Yi1TZTVFVkdhX1dyZEJiRmJQS2NYREpFYUhrV1IzbHhKU25uZFpnd3g2NkJvcWIyQl9lT0JDcldoU3ZIelgyajBkSnJCQ19jQkV0UmtZd3VldWJoRWl1aEZkQUVQOWNIS1lPV1pfQW5McFZ1cTNNNzNyd2xWVmVlOE50SHJXV1RKSU5OaDRZXzNlOUdvRk5iRHdzSlVqeUY0UTVHNTBvMDRjTFdyUQ?oc=5",
+      "published_at": "2027-01-01T11:10:00+00:00",
+      "why_it_matters": "AI 載板吃緊,輝達以長約鎖定產能;傳聞涉及台灣載板廠,反映 ABF 載板供需轉緊(據報,待證實)。",
+      "angle": "ABF 載板再成瓶頸?台韓載板廠擴產與長約模式",
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "rank": 6,
+      "category": "A",
+      "title_original": "OpenAI Doesn’t Rule Out Building Its Own Fab! VP of Hardware: AI Models Already Helping Optimize Custom ASICs and AMD Processors",
+      "title_zh": "OpenAI 不排除自建晶圓廠,硬體副總:AI 模型已協助最佳化自研 ASIC 與 AMD 處理器",
+      "title_en": "OpenAI Doesn’t Rule Out Building Its Own Fab! VP of Hardware: AI Models Already Helping Optimize Custom ASICs and AMD Processors",
+      "source": "mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HNXZSRS1XbUduM0RXV2xnRGpMQkNrSDBDemVQbGVJejNVVzRrZjhjSGZ1NG9ZeTJZNU94X2FhUWRDUzZHWWlOTVhsbjA3UjctbHpyal9JOFg5T3otTFV1WjlKT1VHOFBWQlktZA?oc=5",
+      "published_at": "2027-01-01T20:05:03+00:00",
+      "why_it_matters": "AI 模型公司往晶片與製造延伸的意圖,長期可能改變晶圓代工客戶結構;目前僅為「不排除」表態。",
+      "angle": "AI 巨頭垂直整合:對台積電客戶結構與 AI 輔助晶片設計的影響",
+      "companies": [
+        "OpenAI",
+        "AMD"
+      ]
+    },
+    {
+      "rank": 7,
+      "category": "B",
+      "title_original": "台積電傳調漲先進製程價格手機晶片廠壓力恐加劇| 產經",
+      "title_zh": "台積電傳調漲先進製程價格,手機晶片廠壓力恐加劇",
+      "title_en": "",
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxZm8xWDdTdHlzZkgzVk9hY0ZjbnlSQXJPX3lWNDVHQWt2bmFDTVNtRVRkcXNRemdqWkZqdlBxNi1tMXl0bE5lT0xZYW1mNVEzYU54al95NWotQ182UFE?oc=5",
+      "published_at": "2027-01-01T04:51:00+00:00",
+      "why_it_matters": "先進製程漲價將轉嫁至手機晶片與終端,影響聯發科等 IC 設計毛利與 2027 年手機價格(傳聞,待官方證實)。",
+      "angle": "先進製程漲價鏈:IC 設計、品牌與消費者誰買單",
+      "companies": [
+        "TSMC"
+      ]
+    },
+    {
+      "rank": 8,
+      "category": "B",
+      "title_original": "鴻海砸 139 億元擴張美越 AI 伺服器產能 獲經濟部核准",
+      "title_zh": "鴻海砸 139 億元擴張美、越 AI 伺服器產能,獲經濟部核准",
+      "title_en": "",
+      "source": "商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQbThpZ1ppRXUtU0I1Q0s0NzAyMExMWENwRW5jM1BlM3FlUnJxTDQ2MEdld1RrYWVmSkg3a2RFdWFKMVYyUUQ5bEZnTzdJWlEwRkljZmlvSHZablNxN2twT2lVYVZrWXNrRDl2ZkQ2Wk4waThvS3I1S1N5a3ZhMks2d01uN1JnakMtVWVabHJoZGJPTFVQOHAtbWg4NHJ3TFRXRnI3dmJoSjRBbGxlbzA4d05xaTRid09nWFdXY0RmelpTWmtlVWUwT1dOTVZxSkVsOEF2R05hNXlxaHQwa3lrWEhubkRFYVlGT1pwT1prLXZvcmFiUVA1RkRPSjV4NGtxeWEtZUluU1I3a1EzQ1J4cXNNcEtJbFV4YUl5azR3UzlRYW81X0JfeU5mOHBsejFvcTBOa0ZlU25GU3NSeUM1b2dCZTV3R2lUdURYZ2loSElwdWFYSUE3TldRNGF6Q2hyYk52bDlGc0lpbXZiWVFVcjlFRkdXWUQxeXlz?oc=5",
+      "published_at": "2027-01-01T03:37:15+00:00",
+      "why_it_matters": "台廠持續將 AI 伺服器產能佈局到美國與越南,反映關稅與客戶在地化要求下的供應鏈重組。",
+      "angle": "AI 伺服器「台灣接單、海外生產」比重上升的產業與就業影響",
+      "companies": [
+        "Foxconn",
+        "Wistron"
+      ]
+    },
+    {
+      "rank": 9,
+      "category": "B",
+      "title_original": "TSMC's Jan. 14 Earnings Call to Guide Global Semiconductor Outlook and Capex",
+      "title_zh": "台積電 1 月 14 日法說會將為全球半導體展望與資本支出定調",
+      "title_en": "TSMC's Jan. 14 Earnings Call to Guide Global Semiconductor Outlook and Capex",
+      "source": "The Taiwan Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS04yZUlBLS1HUmtfT2hpT0t6cDQ5Q296OU1nSFpqYWpuangxMVFmN3hsQmJkVmI3aURkYk5JYkJyYTFET1hvSG52OHFHQmJ4b0syT0pHUl9uLUFqY0Uyb3dWMExvbzZWNWlpcFA1bzdMQ1dhbmhxaGREcGN0dG1TUXBfOGJFaFBHMmNfNkFwZlpONll4VTFvS0E1NGdrOUtDbXp4QUlhQnY?oc=5",
+      "published_at": "2027-01-01T11:47:44+00:00",
+      "why_it_matters": "2027 年資本支出與 AI 營收指引是全年供應鏈景氣風向球,市場亦關注漲價與海外廠進度。",
+      "angle": "法說前瞻:資本支出、先進封裝與海外廠三大觀察點",
+      "companies": [
+        "TSMC"
+      ]
+    },
+    {
+      "rank": 10,
+      "category": "B",
+      "title_original": "南韓2026年出口暴衝68.2% 總額達1.193兆美元創歷史新高 | 國際焦點 | 國際",
+      "title_zh": "南韓 2026 年出口暴增 68.2%,總額 1.193 兆美元創新高",
+      "title_en": "",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45V1dtQjhGSlNOeFI1M05fNlVxTU1sQ1ROdDBYZG5mQjdKRUNUNE5wV016bktPbXp5cUF0YWhPUVFpS0xNTk1hOF9raTNPLWtQUk9oTjlleTlBUQ?oc=5",
+      "published_at": "2027-01-01T18:02:22+00:00",
+      "why_it_matters": "記憶體超級週期推升南韓出口,台韓出口差距擴大,凸顯台灣在記憶體領域的結構性缺口。",
+      "angle": "台韓出口消長:記憶體周期 vs 邏輯代工的不同成長模式",
+      "companies": []
+    },
+    {
+      "rank": 11,
+      "category": "B",
+      "title_original": "不只找台積電！SK海力士設立在台AI研究中心，鴻海、聯發科等台廠受關注",
+      "title_zh": "SK 海力士傳在台設 AI 研究中心,鴻海、聯發科等台廠受關注",
+      "title_en": "",
+      "source": "加密城市 CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDBOc180Y1RHM3pJQm1UQnFCOWYtWUxLQW1QNU5sRTlRZFZMVXU2UlplUjExd19rMGFNcXI1d2NwVHRBNDJrTFZZUlhIMlZ5MTNhbnk3Vm9nbjJJUXVDTXFnNjRKWEJmLTQ5cWd6N1Ayd2ZUczZFSldEN09OVW9DZFJQV0k?oc=5",
+      "published_at": "2027-01-01T07:47:15+00:00",
+      "why_it_matters": "記憶體大廠深化在台布局,顯示台灣在 HBM 與先進封裝生態的樞紐地位(媒體報導,細節待確認)。",
+      "angle": "韓系記憶體廠在台研發布局與台灣人才、生態合作",
+      "companies": [
+        "MediaTek",
+        "SK hynix",
+        "Wistron",
+        "TSMC",
+        "Foxconn"
+      ]
+    },
+    {
+      "rank": 12,
+      "category": "C",
+      "title_original": "How the new US chip law could hit China, Nvidia and global trade",
+      "title_zh": "美國晶片新法將如何衝擊中國、輝達與全球貿易",
+      "title_en": "How the new US chip law could hit China, Nvidia and global trade",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpMRldENk1OT3pFV3FHY1hDY01VTU1LRndnR0NGMm5MUG5vSGt3UVlYTXFOZzBEWlBfRFVNNHN6bmtoWGxjR1BZZ05fUnl6dmZ4eHZpRE5OTlY0amF6Nl9faEFQcW4tQXI1T20tZ3lNVDJ0QTdScWR5SVhyV1hEWG9BMnVUYVRmZkIxWmlJVHRkN0NvOXg1R3E2VW1ISkI3TXRSeHJlb1R6bTY4ckxKZVRVd1ZxdE3SAb4BQVVfeXFMT2puN0tqdDc3UDgtZlZDRzVhMThIQkhyZEFaekZULTBGeWstOXpvNFd2bnJRRFdPMEZyaklYTE12Nm9LY3hvNERLQkNBQ1FkbjBIRVp3SUZBZGxUbGZRLXRsWjREbDVCMHlTdlotRExjRVFpcjEtYm54NVJyZV9PMHlhekRmOUcwekpJTk9Xa280Sm5GZEl1dlhaTnk0SFlvcnZ3ZnpKWmlsZ3pMcHNLeWYwcTFwZU9BVG9PY29IQQ?oc=5",
+      "published_at": "2027-01-01T17:06:25+00:00",
+      "why_it_matters": "美國 AI 晶片出口管制入法並上路,對輝達中國營收、台灣晶片與伺服器出口、第三地轉運都有實質影響。",
+      "angle": "出口管制入法後:台廠合規成本與東南亞資料中心的逆風",
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "rank": 13,
+      "category": "C",
+      "title_original": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "title_zh": "紐約州長 Hochul 要求 OpenAI、Google、SpaceX 72 小時內通報 AI 重大事故",
+      "title_en": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn?oc=5",
+      "published_at": "2027-01-01T22:37:00+00:00",
+      "why_it_matters": "紐約 RAISE Act 生效,美國州級 AI 監管成形,前沿模型公司合規要求提高,AI 安全成產業議題。",
+      "angle": "美國州級 AI 法規:對台灣 AI 應用與資安業者的啟示",
+      "companies": [
+        "OpenAI",
+        "Google"
+      ]
+    },
+    {
+      "rank": 14,
+      "category": "C",
+      "title_original": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "title_zh": "中國公布 AI 法完整草案,可對外國限制措施採取報復",
+      "title_en": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "source": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5",
+      "published_at": "2027-01-01T18:02:37+00:00",
+      "why_it_matters": "中國以法律工具回應美國管制,美中科技對抗升級,跨境 AI 服務與供應鏈營運風險升高。",
+      "angle": "美中 AI 法制對抗:台廠兩岸業務的法遵風險",
+      "companies": []
+    },
+    {
+      "rank": 15,
+      "category": "C",
+      "title_original": "賴總統新年談話：台灣製造和中國製造不可混為一談 台積電足以證明",
+      "title_zh": "賴總統新年談話:台灣製造與中國製造不可混為一談,台積電足以證明",
+      "title_en": "",
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOb25yR3NJZlZHOEpHX0VGbjAta29zT0pSYWlVdk5OVHR2cDZ0RkRJYXE3em1HTDVrMHFLalFaeVFrd2FPTXdfMFFHRW53a0JJZXFqclV1WEFaR0Vaa2U4TXVmcVR4WENnZFAxSGVLS0VJdmZOeE9MMzQ4X0EwUVk3dURCWi1ZV2gzb2RoS0xNUVo2dnA1ZlBaR2JlN01mSVZ3eHg5ZzBKTF9yUF9MVWVieXRxNjR0VzhPWkNoYzhYOUx6aUdyVnFzTHpZZ195dUFHSmhDWmZsVjN6MGRzazVobGdxZVVvbjI5M0xWV0swT0hkRnczSVA4bjdQTUxOazdMUkROU0hTV0xlVi03bmVDTU1YbjhMYkhxR081NXZoYzJDcWdySUVseEsyMmpzRnU3X0dDMEY5aUE1SGdpb1RQZHpXUnBEWml4SlZxb3VraWVfc0VfNXRoLU1KcE1LcDRCaGpuTmJBNW1XWGtsdEdTNVBOQTZTTVk1VW0wV3FLMHlqa1RHd0doUUFlNnVkRG4zRk5RdE01dkY3UXlCWkFYQ3NSZmlMT2M?oc=5",
+      "published_at": "2027-01-01T08:05:26+00:00",
+      "why_it_matters": "總統回應美方「晶片中國製」說法,台灣半導體的政治定位成為美台關係與關稅談判的關鍵。",
+      "angle": "半導體與外交:「台灣製造」品牌定位如何影響對美談判",
+      "companies": [
+        "TSMC"
+      ]
+    },
+    {
+      "rank": 16,
+      "category": "D",
+      "title_original": "中國製造業PMI連3月萎縮！ 高科技指數探逾1年低點",
+      "title_zh": "中國製造業 PMI 連 3 月萎縮,高科技指數探逾 1 年低點",
+      "title_en": "",
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ONW9HWVNqdDE3a0FZWjVITGxLdVVBa2tBWllFNTlfRTRkbXhuNE9IWkNXZmRsZXJqUDhSUmFsa0xzWHZlbmk3eFUtQkVsZzdlOFZnY08yNFdxY1NEd0wwRVN4ZmpnODhyNGNDVUk3MnZSRVU0dWE4?oc=5",
+      "published_at": "2027-01-01T13:04:21+00:00",
+      "why_it_matters": "中國製造業需求疲弱,影響成熟製程、零組件與消費電子需求,台廠中國市場營收承壓。",
+      "angle": "中國需求疲軟對成熟製程與零組件廠的影響",
+      "companies": []
+    },
+    {
+      "rank": 17,
+      "category": "D",
+      "title_original": "2026美股成績單出爐！美光狂飆138％、輝達慘跌近28％ 科技七巨頭僅3檔贏大盤- 國際",
+      "title_zh": "2026 美股成績單:美光狂飆 138%、輝達重挫近 28%,科技七巨頭僅 3 檔贏大盤",
+      "title_en": "",
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUNXlnRFRSRm5VMUM5Q0ZGNmNtTzd3X1BfSXkxRGZQeWJjeDJBZ0lvWFdSS0U5cU9xczlELTVSbUE4REdPNjF3T2lnV0E4ZkFRUHgtajZTVUt0bUhRU2Q4?oc=5",
+      "published_at": "2027-01-01T04:25:00+00:00",
+      "why_it_matters": "資本市場從 GPU 轉向記憶體,反映 AI 投資回報疑慮與記憶體缺貨行情,影響 2027 年科技股與供應鏈評價。",
+      "angle": "AI 行情輪動:從 GPU 到記憶體,台股供應鏈評價如何調整",
+      "companies": [
+        "Nvidia",
+        "Micron"
+      ]
+    },
+    {
+      "rank": 18,
+      "category": "W",
+      "title_original": "Anthropic targeted in holiday AI hack that stole Google code",
+      "title_zh": "Anthropic 傳在假期遭 AI 駭客攻擊,Google 程式碼遭竊",
+      "title_en": "Anthropic targeted in holiday AI hack that stole Google code",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
+      "published_at": "2027-01-01T17:52:23+00:00",
+      "why_it_matters": "AI 公司成為攻擊目標,若屬實凸顯 AI 供應鏈資安風險(單一來源報導,細節待證實)。",
+      "angle": "AI 安全:模型公司與合作夥伴的資安責任邊界",
+      "companies": [
+        "Anthropic",
+        "Google"
+      ]
+    },
+    {
+      "rank": 19,
+      "category": "W",
+      "title_original": "SK hynix CEO Urges Renewed Vigilance for 2027",
+      "title_zh": "SK 海力士 CEO 籲 2027 年重新提高警覺",
+      "title_en": "SK hynix CEO Urges Renewed Vigilance for 2027",
+      "source": "Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3g1ZkxqVVBLNWFqRThSSkJMYUtmSnFLX0hnMGUtbjJTTmNfbHVxNmJJNFJKTHFmemxwRUpDRzM0QmRlZUZ2UlpRZnNwMFVJSzZsUmNoTkpWdWtJejFVUks2d0pxNHdNdXR1UWRweE9JZllsOHUzZUtBNXB4V1AydC0xSVZuMTBEMU5FYjhRODRmQQ?oc=5",
+      "published_at": "2027-01-02T00:05:29+00:00",
+      "why_it_matters": "記憶體龍頭在創紀錄獲利之際示警,暗示周期高點風險,對記憶體與相關供應鏈是重要訊號。",
+      "angle": "記憶體超級周期的高點訊號:業者怎麼看 2027",
+      "companies": [
+        "SK hynix"
+      ]
+    },
+    {
+      "rank": 20,
+      "category": "W",
+      "title_original": "3 Headwinds Could Slow the AI Spending Boom in 2027, Apollo Economist Warns",
+      "title_zh": "Apollo 經濟學家警告:三大逆風可能拖慢 2027 年 AI 支出熱潮",
+      "title_en": "3 Headwinds Could Slow the AI Spending Boom in 2027, Apollo Economist Warns",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKMmxwX0Y2WVRyeEhfbThpa2pyMWtvR0lhZ2tjeWx4RG92dEtCSTV1dzdkWllCc3NyOHA3RGVteWtJR3MxUWlLcUQweXh6Z3dyTEtLeWpCMUNJbUpiRjVLUktGanNYaWJ6a1lTNTBkNA?oc=5",
+      "published_at": "2027-01-01T19:08:51+00:00",
+      "why_it_matters": "華爾街開始討論 AI 資本支出放緩風險,台灣 AI 伺服器與晶片供應鏈 2027 年成長假設需要壓力測試。",
+      "angle": "AI 資本支出放緩情境下,台灣供應鏈的敏感度分析",
+      "companies": []
+    }
+  ]
+}
